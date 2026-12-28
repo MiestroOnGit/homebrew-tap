@@ -2,28 +2,28 @@
 class Archmonitor < Formula
   desc "Architecture fitness checker for many languages"
   homepage "https://github.com/MiestroOnGit/archMonitor"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.7.0/archmonitor-macos-aarch64.tar.gz"
-      sha256 "0362631d656bd0de8ccaf03dd6e2f97418d2c6d7f0f0159e2c18e5cd0624cc8c"
+      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.8.0/archmonitor-macos-aarch64.tar.gz"
+      sha256 "a471189e3c42fa26ac2a7fe6bc3da4ec85701ce3a2bc0e502d034d95c10f473d"
     end
     on_intel do
-      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.7.0/archmonitor-macos-x86_64.tar.gz"
-      sha256 "e1fe326b03a2efc7c65ea00aca6b56c990ad4417c79cd1e822ddd17488350296"
+      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.8.0/archmonitor-macos-x86_64.tar.gz"
+      sha256 "475ba2824ff9f74406ef5af3e6d6c7439e65d956bfb4e2bf6b3bb8f4b8d3799e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.7.0/archmonitor-linux-aarch64.tar.gz"
-      sha256 "8e894f86461e0ff637fcf8ab16f5eaab3ee3cb9ff9e05baa890bd14c5239ac80"
+      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.8.0/archmonitor-linux-aarch64.tar.gz"
+      sha256 "a9add5187b69367e615679b860a76fcc8df989ab91172f72494e4199b76bddbb"
     end
     on_intel do
-      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.7.0/archmonitor-linux-x86_64.tar.gz"
-      sha256 "11911fa7f5556d34f3bc8775e54c9e1cb7752d0be88d538b9e86e6d32ad37a0c"
+      url "https://github.com/MiestroOnGit/archMonitor/releases/download/v0.8.0/archmonitor-linux-x86_64.tar.gz"
+      sha256 "5169c9b3584fe20afe46cd325c1561c065d626ad4b77caa66abdf4b48e977db1"
     end
   end
 
